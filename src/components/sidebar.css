@@ -1,0 +1,197 @@
+.Sidebar {
+  width: 100%; /* Fit the 11rem grid column from AppGlass */
+  background-color: #f0f0f0;
+  padding: 20px;
+  height: 100%;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+/* Container holding the logo */
+.logo-container {
+  max-width: 100%;
+  overflow: hidden;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Logo styling */
+.logo-container img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+
+.logo img {
+  width: 120px;
+  height: 100px;
+  margin-right: 10px;
+}
+
+.logo > span {
+  font-size: 10px;
+  font-weight: 700;
+  color: #333;
+  font-family: "Pacifico", cursive; /* Use a decorative font */
+}
+
+.logo > span > span {
+  color: blue;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  cursor: pointer;
+  height: 2.5rem;
+  position: relative;
+  transition: all 0.3s ease; /* Reduced from 5s for better UX */
+  font-size: 14px;
+  border-radius: 0.7rem;
+  color: #333;
+}
+
+
+
+.active {
+  background: orange;
+  margin-left: 0;
+}
+
+.active::before {
+  content: "";
+  width: 8px;
+  height: 100%;
+  background: blue;
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-radius: 0.7rem 0 0 0.7rem;
+}
+
+.menuItem svg {
+  width: 24px;
+  height: 24px;
+  margin-right: 10px;
+  color: #333;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* Reduced from 40px for better spacing */
+  flex: 1;
+}
+
+.menu .menuItem:last-child {
+  position: absolute;
+  bottom: 2.3rem;
+  width: calc(100% - 40px); /* Account for padding */
+}
+
+/* Base styles already provided above remain unchanged */
+
+/* === Medium devices (tablets, 768px and up) === */
+@media screen and (max-width: 1024px) {
+  .Sidebar {
+    padding: 15px;
+  }
+
+  .logo img {
+    width: 90px;
+    height: 75px;
+  }
+
+  .logo > span {
+    font-size: 1.3rem;
+  }
+
+  .menuItem {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .menuItem svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* === Small devices (landscape phones, 576px and up) === */
+@media screen and (max-width: 768px) {
+  .Sidebar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: auto;
+    padding: 10px;
+    width: 100%;
+  }
+
+  .logo {
+    margin-bottom: 0;
+  }
+
+  .menu {
+    flex-direction: row;
+    gap: 15px;
+  }
+
+  .menuItem {
+    font-size: 12px;
+    padding: 6px;
+  }
+
+  .menuItem svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .menu .logout {
+    position: static;
+    margin-left: auto;
+  }
+}
+
+/* === Extra small devices (phones < 576px) === */
+@media screen and (max-width: 480px) {
+  .Sidebar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+  }
+
+  .logo img {
+    width: 70px;
+    height: 60px;
+  }
+
+  .logo > span {
+    font-size: 1.1rem;
+  }
+
+  .menu {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  /* .menuItem {
+    font-size: 11px;
+    padding: 6px 8px;
+  }
+
+  .menuItem svg {
+    width: 16px;
+    height: 16px;
+  } */
+}
+

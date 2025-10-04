@@ -1,0 +1,60 @@
+.Updates {
+    width: 80%; /* Take full width of the parent */
+    background: white;
+    border-radius: 0.7rem;
+    padding: 1.5rem; /* Increased padding for a spacious feel */
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-size: 14px; /* Slightly larger for readability */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Add a subtle shadow for depth */
+    margin-bottom: 0; /* Remove the large margin */
+    transition: transform 0.2s ease; /* Add a hover effect */
+    margin-left: 10px;
+   
+}
+
+.Updates:hover {
+    transform: translateY(-3px); /* Slight lift on hover */
+}
+
+.update {
+    display: flex;
+    align-items: center; /* Vertically center the content */
+    gap: 0.8rem; /* Slightly larger gap for better spacing */
+    padding: 0.5rem 0; /* Add padding for separation between updates */
+    border-bottom: 1px solid #f0f0f0; /* Add a subtle divider */
+}
+
+.update:last-child {
+    border-bottom: none; /* Remove border from the last update */
+}
+
+.update > img {
+    width: 3.2rem;
+    height: 3.2rem;
+    border-radius: 50%; /* Make the image circular */
+    object-fit: cover; /* Ensure the image fits nicely */
+}
+
+.noti {
+    flex: 1; /* Take up remaining space */
+}
+
+.noti > div {
+    margin-bottom: 0.3rem;
+}
+
+.noti > div > span:nth-of-type(1) {
+    font-weight: 700; /* Bolder name */
+    color: #333;
+}
+
+.noti > div > span:nth-of-type(2) {
+    color: #555; /* Slightly lighter for the notification */
+}
+
+.noti > span {
+    color: #888; /* Lighter color for the timestamp */
+    font-size: 12px;
+}

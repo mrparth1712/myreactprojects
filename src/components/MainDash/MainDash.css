@@ -1,0 +1,63 @@
+.MainDash {
+    display: flex;
+    flex-direction: column;
+    width: 100%; /* changed from 80% */
+    margin: 1rem auto; /* centers and adds spacing */
+    padding: 1rem; /* optional: adds some padding */
+    box-sizing: border-box;
+}
+  .mainContent {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    overflow-x: hidden;
+  }
+  
+  
+  body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+  }
+  
+  .container {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  
+  /* For screens less than 780px */
+  @media (max-width: 780px) {
+    .main-wrapper {
+      width: 100%;
+      padding: 0 10px;
+      box-sizing: border-box;
+    }
+  
+    .dashboard-content {
+      width: 100%;
+      margin: 0 auto;
+    }
+  }
+  
+.MainDash h1 {
+    margin-left: 0;
+    text-align: center;
+    padding-top: 10px;
+}
+
+/* Tablet and below */
+@media screen and (max-width: 1200px) {
+    .MainDash {
+        margin-top: 2rem;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+    .MainDash {
+        align-items: center;
+        text-align: center;
+    }
+}
